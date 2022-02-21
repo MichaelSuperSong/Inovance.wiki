@@ -2,9 +2,10 @@
 这篇文章主要介绍Git分布式版本管理与集中式管理的一些差异，总结下Git常用命令作为日后的速查表，最后介绍Git进阶的一些案例。
 本文分为以下几个部分：
 
-Git与SVN差异
-Git常用命令
-Git进阶指南
+# Git与SVN差异
+# Git常用命令
+# Git进阶指南
+
 Git与SVN差异
 Git的第一个版本是Linux之父Linus Torvalds亲手操刀设计和实现的,Git 基于 DAG 结构 (Directed Acyclic Graph)，其运行起来相当的快,它已经是现在的主流。
 
